@@ -40,7 +40,6 @@ return static function(RectorConfig $rectorConfig): void {
 };
 ```
 
-License
--------
+## License
 
-This bundle is under the MIT license. See the complete license [in the bundle](LICENSE).
+[MIT](LICENSE) Copyright (c) 2026 Oro Inc.
